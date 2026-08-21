@@ -1,0 +1,313 @@
+[
+    {
+        "id": 1,
+        "question": "What is the management fee of Alfalah Islamic Money Market Fund?",
+        "gold_terms": [
+            "alfalah islamic",
+            "management fee",
+            "1.25%"
+        ],
+        "expected_answer": "Up to 1.25% per annum of the average daily net assets of the scheme"
+    },
+    {
+        "id": 2,
+        "question": "What is the minimum initial investment of Alfalah Islamic Money Market Fund?",
+        "gold_terms": [
+            "alfalah islamic",
+            "min. initial investment",
+            "500"
+        ],
+        "expected_answer": "PKR 500/-"
+    },
+    {
+        "id": 3,
+        "question": "What is the minimum subsequent investment of Alfalah Islamic Money Market Fund?",
+        "gold_terms": [
+            "alfalah islamic",
+            "min. subsequent investment",
+            "100"
+        ],
+        "expected_answer": "PKR 100/-"
+    },
+    {
+        "id": 4,
+        "question": "What is the risk profile of Alfalah Islamic Money Market Fund?",
+        "gold_terms": [
+            "alfalah islamic",
+            "risk profile",
+            "low"
+        ],
+        "expected_answer": "Low"
+    },
+    {
+        "id": 5,
+        "question": "What is the launch date of Alfalah Islamic Money Market Fund?",
+        "gold_terms": [
+            "alfalah islamic",
+            "launch date",
+            "apr 14, 2023"
+        ],
+        "expected_answer": "Apr 14, 2023"
+    },
+    {
+        "id": 6,
+        "question": "What is the sales load of Alfalah Islamic Money Market Fund?",
+        "gold_terms": [
+            "alfalah islamic",
+            "sales load",
+            "2.00%"
+        ],
+        "expected_answer": "Up to 2.00%"
+    },
+    {
+        "id": 7,
+        "question": "What is the NAV of Alfalah Islamic Money Market Fund in July 2026?",
+        "gold_terms": [
+            "alfalah islamic",
+            "nav",
+            "101.54"
+        ],
+        "expected_answer": "101.54"
+    },
+    {
+        "id": 8,
+        "question": "What was the July 2026 return of Alfalah Islamic Money Market Fund?",
+        "gold_terms": [
+            "alfalah islamic",
+            "july-26",
+            "10.63%"
+        ],
+        "expected_answer": "10.63%"
+    },
+    {
+        "id": 9,
+        "question": "What percentage of Alfalah Islamic Money Market Fund was invested in ICPs / Sukuk in July?",
+        "gold_terms": [
+            "alfalah islamic",
+            "icps / sukuk",
+            "27.5%"
+        ],
+        "expected_answer": "27.5%"
+    },
+    {
+        "id": 10,
+        "question": "What was the YTM of Alfalah Islamic Money Market Fund?",
+        "gold_terms": [
+            "alfalah islamic",
+            "ytm",
+            "11.5%"
+        ],
+        "expected_answer": "11.5%"
+    },
+
+    {
+        "id": 11,
+        "question": "What is the management fee of Alfalah Islamic Amdani Fund?",
+        "gold_terms": [
+            "alfalah islamic amdani fund",
+            "management fee",
+            "1.25%"
+        ],
+        "expected_answer": "Up to 1.25% per annum of the average net daily net assets of the scheme"
+    },
+    {
+        "id": 12,
+        "question": "What is the minimum initial investment of Alfalah Islamic Amdani Fund?",
+        "gold_terms": [
+            "alfalah islamic amdani fund",
+            "min. initial investment",
+            "500"
+        ],
+        "expected_answer": "PKR 500/-"
+    },
+    {
+        "id": 13,
+        "question": "What was the July 2026 return of Alfalah Islamic Amdani Fund?",
+        "gold_terms": [
+            "alfalah islamic amdani fund",
+            "july-26",
+            "11.34%"
+        ],
+        "expected_answer": "11.34%"
+    },
+
+    {
+        "id": 14,
+        "question": "What is the management fee of Alfalah GHP Islamic Income Fund?",
+        "gold_terms": [
+            "alfalah ghp islamic income fund",
+            "management fee",
+            "1.5%"
+        ],
+        "expected_answer": "Up to 1.5% per annum of the average daily net assets of the Scheme"
+    },
+    {
+        "id": 15,
+        "question": "What is the minimum initial investment of Alfalah GHP Islamic Income Fund?",
+        "gold_terms": [
+            "alfalah ghp islamic income fund",
+            "min. initial investment",
+            "500"
+        ],
+        "expected_answer": "PKR 500/-"
+    },
+    {
+        "id": 16,
+        "question": "What was the July 2026 return of Alfalah GHP Islamic Income Fund?",
+        "gold_terms": [
+            "alfalah ghp islamic income fund",
+            "july-26",
+            "8.24%"
+        ],
+        "expected_answer": "8.24%"
+    },
+
+    {
+        "id": 17,
+        "question": "What is the management fee of Alfalah Islamic Income Growth Fund?",
+        "gold_terms": [
+            "alfalah islamic income growth fund",
+            "management fee",
+            "1.5%"
+        ],
+        "expected_answer": "Upto 1.5% of Average daily Net Assets"
+    },
+    {
+        "id": 18,
+        "question": "What is the risk profile of Alfalah GHP Islamic Stock Fund?",
+        "gold_terms": [
+            "alfalah ghp islamic stock fund",
+            "risk profile",
+            "high"
+        ],
+        "expected_answer": "High"
+    },
+    {
+        "id": 19,
+        "question": "What is the management fee of Alfalah GHP Islamic Stock Fund?",
+        "gold_terms": [
+            "alfalah ghp islamic stock fund",
+            "management fee",
+            "3.00%"
+        ],
+        "expected_answer": "Upto 3.00% per annum of the average daily net assets of the Scheme"
+    },
+    {
+        "id": 20,
+        "question": "What was the July 2026 return of Alfalah GHP Islamic Stock Fund?",
+        "gold_terms": [
+            "alfalah ghp islamic stock fund",
+            "july-26",
+            "-4.11%"
+        ],
+        "expected_answer": "-4.11%"
+    },
+
+    {
+        "id": 21,
+        "question": "What is the management fee of Alfalah GHP Islamic Dedicated Equity Fund?",
+        "gold_terms": [
+            "alfalah ghp islamic dedicated equity fund",
+            "management fee",
+            "3.00%"
+        ],
+        "expected_answer": "Upto 3.00% per annum of the average daily net assets of the Scheme"
+    },
+    {
+        "id": 22,
+        "question": "What is the minimum initial investment of Alfalah GHP Islamic Dedicated Equity Fund?",
+        "gold_terms": [
+            "alfalah ghp islamic dedicated equity fund",
+            "min. initial investment",
+            "10,000"
+        ],
+        "expected_answer": "PKR 10,000/-"
+    },
+
+    {
+        "id": 23,
+        "question": "What is the management fee of Alfalah GHP Islamic Value Fund?",
+        "gold_terms": [
+            "alfalah ghp islamic value fund",
+            "management fee",
+            "1.25%"
+        ],
+        "expected_answer": "Up to 1.25% of money market portion"
+    },
+    {
+        "id": 24,
+        "question": "What is the investment objective of Alfalah GHP Islamic Value Fund?",
+        "gold_terms": [
+            "alfalah ghp islamic value fund",
+            "investment objective",
+            "potentially high return"
+        ],
+        "expected_answer": "To earn a potentially high return through allocation of assets between Shari’ah Compliant Equity Instruments, Shari’ah Compliant Fixed Income Instruments and other Shari’ah Compliant instruments permitted by SECP and Shari’ah"
+    },
+
+    {
+        "id": 25,
+        "question": "What is the management fee of Alfalah Islamic Asset Allocation Fund Plan I?",
+        "gold_terms": [
+            "asset allocation fund plan i",
+            "management fee",
+            "3%"
+        ],
+        "expected_answer": "Up to 3% p.a. for the equity portion, up to 1.5% p.a. for the fixed income portion, and up to 1.25% for the money market portion"
+    },
+    {
+        "id": 26,
+        "question": "What was the July 2026 return of Alfalah Islamic Asset Allocation Fund Plan I?",
+        "gold_terms": [
+            "asset allocation fund plan i",
+            "july-26",
+            "0.96%"
+        ],
+        "expected_answer": "0.96%"
+    },
+
+    {
+        "id": 27,
+        "question": "What is the management fee of Alfalah Islamic Sovereign Fund Plan II?",
+        "gold_terms": [
+            "alfalah islamic sovereign",
+            "plan ii",
+            "management fee",
+            "1.5%"
+        ],
+        "expected_answer": "Upto 1.5% of average Annual Net Assets within allowed expense ratio limit"
+    },
+    {
+        "id": 28,
+        "question": "What is the maturity date of Alfalah Islamic Sovereign Fund Plan II?",
+        "gold_terms": [
+            "alfalah islamic sovereign",
+            "plan ii",
+            "13-dec-26"
+        ],
+        "expected_answer": "13-Dec-26"
+    },
+
+    {
+        "id": 29,
+        "question": "What is the management fee of Alfalah Islamic Stable Return Fund Plan XIX?",
+        "gold_terms": [
+            "alfalah islamic stable return fund",
+            "plan xix",
+            "management fee",
+            "1%"
+        ],
+        "expected_answer": "Upto 1%"
+    },
+    {
+        "id": 30,
+        "question": "What is the target return of Alfalah Islamic Stable Return Fund Plan XIX?",
+        "gold_terms": [
+            "alfalah islamic stable return fund",
+            "plan xix",
+            "target return",
+            "11.10%"
+        ],
+        "expected_answer": "11.10% - 11.20%"
+    }
+]

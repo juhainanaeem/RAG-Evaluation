@@ -1,0 +1,776 @@
+id,question,reference_answer,generated_answer,k_chunks_retrieved,hallucination_rate_pct,hallucination_verdict,chunk_support_matrix,chunk_support_rate_pct,total_claims,supported_claims,contradicted_claims,not_found_claims,correctness_vs_reference,correctness_explanation,retrieved_chunks,claim_details,error
+1,What is the reporting period of the Islamic Fund Managers Report?,,The Islamic Fund Managers Report covers the period of **July 2026**【0】.,8,0.0,GROUNDED,"0,0,1,1,0,0,0,1",37.5,1,1,0,0,NOT_ENOUGH_INFO,No reference answer was provided for comparison.,"CHUNK ID: 59
+
+MAIN HEADING:
+Alfalah GHP Islamic Value Fund
+
+SUB HEADING:
+FUND INFORMATION
+
+CONTENT:
+## FUND INFORMATION
+
+**Fund Stability Rating:** **Category:** **Fund Type:**
+
+Not Yet Rated
+Shariah Comp. Asset Alloc. Scheme
+Open Ended
+
+**Benchmark:** Daily weighted return of KMI-30 Index for equity portion & 75% six (6) months PKISRV rates + 25% six (6) months average of the highest rates on savings account of three (3) AA rated scheduled Islamic Banks or Islamic Windows of Conventional Banks as selected by MUFAP for fixed income portion & 90% three (3) months PKISRV rates + 10% three (3) months average of the highest rates on savings account of three (3) AA rated scheduled Islamic Banks or Islamic Windows of Conventional Banks as selected by MUFAP for Money Market portion, based on Fund's actual allocation.
+
+**Benchmark:**
+
+|                              |                                                                                                       |
+| ---------------------------- | ----------------------------------------------------------------------------------------------------- |
+| **Launch date:**             | Oct 12, 2017                                                                                          |
+| **Par Value:**               | PKR 100/-                                                                                             |
+| **Pricing:**                 | Forward Day                                                                                           |
+| **SalesLoad:**               | up to 2.00%                                                                                           |
+| **Risk Profile:**            | High                                                                                                  |
+| **Management Fee\*\*\*:**    | Upto 3% p.a. equity portion, upto 1.5% p.a for fixed income fund, up to 1.25% of money market portion |
+| **Min. Initial Investment:** | PKR 500/-                                                                                             |
+| **Min. Suseq. Investment:**  | PKR 100/-                                                                                             |
+| **Auditor:**                 | Grant Thornton Pakistan                                                                               |
+| **Trustee:**                 | CDC Pakistan Limited                                                                                  |
+| **Listing:**                 | Pakistan Stock Exchange                                                                               |
+| **Dealing Days:**            | Monday - Friday                                                                                       |
+| **Cut-Off Time:**            | 9:00 am - 4:00 pm                                                                                     |
+| **Leverage:**                | NIL                                                                                                   |
+
+
+Upto 3% p.a. equity portion, upto 1.5% p.a for fixed income fund, up to 1.25% of money market portion
+
+* Calculated on 12-month trailing data.
+
+**Since inception return is calculated on Compounded Annual Growth Rate (CAGR).
+
+*** Management fee of the fund has been amended from July 01, 2025 through 08th supplemental OD with consent of the SECP.
+
+## TOTAL EXPENSE RATIO BREAKUP
+
+---
+
+CHUNK ID: 38
+
+MAIN HEADING:
+Alfalah Islamic Income Growth Fund
+
+SUB HEADING:
+FUND INFORMATION
+
+CONTENT:
+**Since inception return is calculated on Compounded Annual Growth Rate (CAGR).
+
+*** Management fee of the fund has been amended from July 01, 2025 through 12th supplemental OD with consent of the SECP.
+
+**Since inception return is calculated on Compounded Annual Growth Rate (CAGR). *** Management fee of the fund has been amended from July 01, 2025 through 12th supplemental OD with consent of the SECP.
+
+**Khaldoon Bin Latif** Chief Executive Officer
+**Ayub Khuhro** Chief In
+
+[...truncated for CSV...]","[{""claim"": ""The Islamic Fund Managers Report covers the period of July 2026."", ""verdict"": ""SUPPORTED"", ""supporting_chunk"": 3, ""explanation"": ""Chunk 3 explicitly titles the report as \""ISLAMIC FUND MANAGERS REPORT\"" with the date \""July, 2026\"".""}]",
+2,What AMC rating does Alfalah Investments have according to VIS?,,Alfalah Investments is rated **“AM1”** by VIS.,8,0.0,GROUNDED,"0,0,1,0,0,0,0,0",12.5,1,1,0,0,NOT_ENOUGH_INFO,No reference answer was provided for comparison.,"CHUNK ID: 52
+
+MAIN HEADING:
+Alfalah GHP Islamic Dedicated Equity Fund
+
+SUB HEADING:
+
+
+CONTENT:
+# Alfalah GHP Islamic Dedicated Equity Fund
+
+AMC Rating: ""AM1"" by VIS 26-Jan-26
+
+AMC Rating: ""AM1"" by VIS 26-Jan-26
+
+AMC rating: ""AM1"" by PACRA 29-August-25
+
+---
+
+CHUNK ID: 65
+
+MAIN HEADING:
+Alfalah Islamic Asset Allocation Fund Plan I
+
+SUB HEADING:
+
+
+CONTENT:
+# Alfalah Islamic Asset Allocation Fund Plan I
+
+AMC Rating: ""AM1"" by VIS 26-Jan-26
+AMC rating: ""AM1"" by PACRA 29-August-25
+
+AMC Rating: ""AM1"" by VIS 26-Jan-26
+
+---
+
+CHUNK ID: 3
+
+MAIN HEADING:
+
+
+SUB HEADING:
+
+
+CONTENT:
+| 
+
+
+
+
+
+RATED **AM1**
+by VIS & PACRA
+
+Islamic
+
+Alfalah Investments
+
+# ISLAMIC MONEY MARKET FUNDS
+
+Mosque and praying figure illustration
+
+# SHARIAH FUND MANAGERS REPORT
+
+ | 
+
+
+
+
+
+# Fund Managers' Report July-2026
+
+AMC Rating: ""AM1"" by VIS 26-Jan-26
+AMC rating: ""AM1"" by PACRA 29-August-25
+
+---
+
+CHUNK ID: 158
+
+MAIN HEADING:
+Alfalah Islamic Stable Return Fund - Plan XIX
+
+SUB HEADING:
+
+
+CONTENT:
+# Alfalah Islamic Stable Return Fund - Plan XIX
+
+AMC Rating: ""AM1"" by VIS 26-Jan-26
+
+AMC rating: ""AM1"" by PACRA 29-August-25
+
+---
+
+CHUNK ID: 14
+
+MAIN HEADING:
+Alfalah Islamic Amdani Fund (Formerly: Alfalah Islamic Rozana Amdani Fund)
+
+SUB HEADING:
+
+
+CONTENT:
+# Alfalah Islamic Amdani Fund (Formerly: Alfalah Islamic Rozana Amdani Fund)
+
+AMC Rating: ""AM1"" by VIS 26-Jan-26
+AMC rating: ""AM1"" by PACRA 29-August-25
+
+---
+
+CHUNK ID: 113
+
+MAIN HEADING:
+Alfalah GHP Islamic Prosperity Planning Fund - II
+
+SUB HEADING:
+
+
+CONTENT:
+# Alfalah GHP Islamic Prosperity Planning Fund - II
+
+AMC Rating: ""AM1"" by VIS 26-Jan-26
+AMC rating: ""AM1"" by PACRA 29-August-25
+
+(Alfalah KTrade Islamic Plan 7 )
+
+---
+
+CHUNK ID: 102
+
+MAIN HEADING:
+Alfalah GHP Islamic Prosperity Planning Fund
+
+SUB HEADING:
+
+
+CONTENT:
+# Alfalah GHP Islamic Prosperity Planning Fund
+
+AMC Rating: ""AM1"" by VIS 26-Jan-26
+
+AMC rating: ""AM1"" by PACRA 29-August-25
+
+---
+
+CHUNK ID: 149
+
+MAIN HEADING:
+Alfalah Balochistan Islamic Pension Fund
+
+SUB HEADING:
+
+
+CONTENT:
+# Alfalah Balochistan Islamic Pension Fund
+
+AMC Rating: ""AM1"" by VIS 26-Jan-26
+AMC rating: ""AM1"" by PACRA 29-August-25","[{""claim"": ""Alfalah Investments is rated \""AM1\"" by VIS"", ""verdict"": ""SUPPORTED"", ""supporting_chunk"": 3, ""explanation"": ""Chunk 3 explicitly states that Alfalah Investments is rated AM1 by VIS.""}]",
+3,What AMC rating does Alfalah Investments have according to PACRA?,,Alfalah Investments is rated **“AM1” by PACRA**.,8,0.0,GROUNDED,"0,1,1,1,1,1,1,1",87.5,1,1,0,0,NOT_ENOUGH_INFO,No reference answer was provided for comparison.,"CHUNK ID: 84
+
+MAIN HEADING:
+Alfalah Islamic Sovereign Fund - Plan II
+
+SUB HEADING:
+FUND INFORMATION
+
+CONTENT:
+| **Fund Stability Rating:**   | AA+(f) by PACRA 24-JUN-26                                                                                                                                                                                        |
+| ---------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Category:**                | Shariah Complaint Sovereign Income Scheme                                                                                                                                                                        |
+| **Fund Type:**               | Open Ended                                                                                                                                                                                                       |
+| **Benchmark:**               | 90% six (6) months PKISRV rates + 10% six (6) months average of the highest rates on savings account of three (3) AA rated scheduled Islamic Banks or Islamic Windows of Conventional Banks as selected by MUFAP |
+| **Launch date:**             | Dec 13, 2023                                                                                                                                                                                                     |
+| **Par Value:**               | PKR 100/-                                                                                                                                                                                                        |
+| **Pricing:**                 | Forward Day                                                                                                                                                                                                      |
+| **Sales Load:**              | upto 3.00%                                                                                                                                                                                                       |
+| **Risk Profile:**            | Medium                                                                                                                                                                                                           |
+| **Management Fee\*\*\*:**    | Upto 1.5% of average Annual Net Assets within allowed expense ratio limit.                                                                                                                                       |
+| **Min. Initial Investment:** | PKR 500/-                                                                                                                                                                                                        |
+| **Min. Suseq. Investment:**  | PKR 100/-                                                                                                                                                                                                        |
+| **Auditor:**                 | Yousuf Adil Chartered Accountants                                                                                                                                                                                |
+
+---
+
+CHUNK ID: 65
+
+MAIN HEADING:
+Alfalah Islamic Asset Allocation Fund Plan I
+
+SUB HEADING:
+
+
+CONTENT:
+# Alfalah Islamic Asset Allocation Fund Plan I
+
+AMC Rating: ""AM1"" by VIS 26-Jan-26
+AMC rating: ""AM1"" by PACRA 29-August-25
+
+AMC Rating: ""AM1"" by VIS 26-Jan-26
+
+---
+
+CHUNK ID: 52
+
+MAIN HEADING:
+Alfalah GHP Islamic Dedicated Equity Fund
+
+SUB HEADING:
+
+
+CONTENT:
+# Alfalah GHP Islamic Dedicated Equity Fund
+
+AMC Rating: ""AM1"" by VIS 26-Jan-26
+
+AMC Rating: ""AM1"" by VIS 26-J
+
+[...truncated for CSV...]","[{""claim"": ""Alfalah Investments is rated \""AM1\"" by PACRA"", ""verdict"": ""SUPPORTED"", ""supporting_chunk"": 5, ""explanation"": ""Chunk 5 explicitly states that Alfalah Investments is rated AM1 by PACRA.""}]",
+4,What is the risk profile of Alfalah Islamic Money Market Fund?,,Risk profile: Low,5,0.0,GROUNDED,"1,0,0,0,0",20.0,1,1,0,0,NOT_ENOUGH_INFO,No reference answer was provided for comparison.,"CHUNK ID: 6
+
+MAIN HEADING:
+Alfalah Islamic Money Market Fund
+
+SUB HEADING:
+FUND INFORMATION
+
+CONTENT:
+|                              |                                                                                                                                                                                                                       |
+| ---------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Fund Stability Rating:**   | AA(f) by PACRA 24-JUN-2026                                                                                                                                                                                            |
+| **Category:**                | Shariah Compliant Money Market Scheme                                                                                                                                                                                 |
+| **Fund Type:**               | Open Ended                                                                                                                                                                                                            |
+| **Benchmark:**               | 90% three (3) months PKISRV rates + 10% three (3) months average of the highest rates on savings account of three (3) AA rated scheduled Islamic Banks or Islamic Windows of Conventional Banks as selected by MUFAP. |
+| **Launch date:**             | Apr 14, 2023                                                                                                                                                                                                          |
+| **Par Value:**               | PKR 100/-                                                                                                                                                                                                             |
+| **Pricing:**                 | Backward Day                                                                                                                                                                                                          |
+| **Sales Load:**              | up to 2.00%                                                                                                                                                                                                           |
+| **Risk Profile:**            | Low                                                                                                                                                                                                                   |
+| **Management Fee\*\*\*:**    | upto. 1.25% per annum of the average daily net assets of the Scheme                                                                                                                                                   |
+| **Min. Initial Investment:** | PKR 500/-                                                                                                                                                                                                             |
+| **Min. Suseq. Investment:**  | PKR 100/-                                                                                                                                                                                                             |
+
+---
+
+CHUNK ID: 5
+
+MAIN HEADING:
+Alfalah Islamic Money Market Fund
+
+SUB HEADING:
+FUND INFORMATION
+
+CONTENT:
+## FUND INFORMATION
+
+---
+
+CHUNK ID: 7
+
+MAIN HEADING:
+Alfalah Islamic Money Market Fund
+
+SUB HEADING:
+FUND INFORMATION
+
+CONTENT:
+| **Min. Suseq. Investment:**  | PKR 100/-                                                                                                                                      
+
+[...truncated for CSV...]","[{""claim"": ""The risk profile of Alfalah Islamic Money Market Fund is Low."", ""verdict"": ""SUPPORTED"", ""supporting_chunk"": 1, ""explanation"": ""Chunk 1 explicitly lists the Risk Profile as Low.""}]",
+5,What type of scheme is Alfalah Islamic Money Market Fund?,,Alfalah Islamic Money Market Fund is a **Shariah Compliant Money Market Scheme**.,5,0.0,GROUNDED,"0,1,0,0,0",20.0,1,1,0,0,NOT_ENOUGH_INFO,No reference answer was provided for comparison.,"CHUNK ID: 5
+
+MAIN HEADING:
+Alfalah Islamic Money Market Fund
+
+SUB HEADING:
+FUND INFORMATION
+
+CONTENT:
+## FUND INFORMATION
+
+---
+
+CHUNK ID: 6
+
+MAIN HEADING:
+Alfalah Islamic Money Market Fund
+
+SUB HEADING:
+FUND INFORMATION
+
+CONTENT:
+|                              |                                                                                                                                                                                                                       |
+| ---------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Fund Stability Rating:**   | AA(f) by PACRA 24-JUN-2026                                                                                                                                                                                            |
+| **Category:**                | Shariah Compliant Money Market Scheme                                                                                                                                                                                 |
+| **Fund Type:**               | Open Ended                                                                                                                                                                                                            |
+| **Benchmark:**               | 90% three (3) months PKISRV rates + 10% three (3) months average of the highest rates on savings account of three (3) AA rated scheduled Islamic Banks or Islamic Windows of Conventional Banks as selected by MUFAP. |
+| **Launch date:**             | Apr 14, 2023                                                                                                                                                                                                          |
+| **Par Value:**               | PKR 100/-                                                                                                                                                                                                             |
+| **Pricing:**                 | Backward Day                                                                                                                                                                                                          |
+| **Sales Load:**              | up to 2.00%                                                                                                                                                                                                           |
+| **Risk Profile:**            | Low                                                                                                                                                                                                                   |
+| **Management Fee\*\*\*:**    | upto. 1.25% per annum of the average daily net assets of the Scheme                                                                                                                                                   |
+| **Min. Initial Investment:** | PKR 500/-                                                                                                                                                                                                             |
+| **Min. Suseq. Investment:**  | PKR 100/-                                                                                                                                                                                                             |
+
+---
+
+CHUNK ID: 7
+
+MAIN HEADING:
+Alfalah Islamic Money Market Fund
+
+SUB HEADING:
+FUND INFORMATION
+
+CONTENT:
+| **Min. Suseq. Investment:**  | PKR 100/-                                                                                                                                      
+
+[...truncated for CSV...]","[{""claim"": ""Alfalah Islamic Money Market Fund is a Shariah Compliant Money Market Scheme"", ""verdict"": ""SUPPORTED"", ""supporting_chunk"": 2, ""explanation"": ""Chunk 2 lists the Category as 'Shariah Compliant Money Market Scheme', directly confirming the claim.""}]",
+6,What is the risk profile of Alfalah Islamic Amdani Fund?,,I could not find this information in the document.,1,,ABSTAINED,0,0.0,0,0,0,0,NOT_ENOUGH_INFO,No reference answer provided to compare.,"CHUNK ID: 14
+
+MAIN HEADING:
+Alfalah Islamic Amdani Fund (Formerly: Alfalah Islamic Rozana Amdani Fund)
+
+SUB HEADING:
+
+
+CONTENT:
+# Alfalah Islamic Amdani Fund (Formerly: Alfalah Islamic Rozana Amdani Fund)
+
+AMC Rating: ""AM1"" by VIS 26-Jan-26
+AMC rating: ""AM1"" by PACRA 29-August-25",[],
+7,What is the risk profile of Alfalah GHP Islamic Income Fund?,,Medium,5,0.0,GROUNDED,"1,0,0,0,0",20.0,1,1,0,0,NOT_ENOUGH_INFO,No reference answer was provided for comparison.,"CHUNK ID: 26
+
+MAIN HEADING:
+Alfalah GHP Islamic Income Fund
+
+SUB HEADING:
+FUND INFORMATION
+
+CONTENT:
+|                              |                                                                                                                                                                                                                 |
+| ---------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Fund Stability Rating:**   | AA-(f) by PACRA 10-Jul-26                                                                                                                                                                                       |
+| **Category:**                | Shariah Compliant Income Scheme                                                                                                                                                                                 |
+| **Fund Type:**               | Open Ended                                                                                                                                                                                                      |
+| **Benchmark:**               | 75% six (6) months PKISRV rates +25% six (6) months average of the highest rates on savings account of three (3) AA rated scheduled Islamic Banks or Islamic Windows of Conventional Banks as selected by MUFAP |
+| **Launch date:**             | Dec 3, 2009                                                                                                                                                                                                     |
+| **Par Value:**               | PKR 100/-                                                                                                                                                                                                       |
+| **Pricing:**                 | Forward Day                                                                                                                                                                                                     |
+| **Sales Load:**              | up to 2.00%                                                                                                                                                                                                     |
+| **Risk Profile:**            | Medium                                                                                                                                                                                                          |
+| **Management Fee\*\*\*:**    | up to 1.5% per annum of the average daily net assets of the Scheme.                                                                                                                                             |
+| **Min. Initial Investment:** | PKR 500/-                                                                                                                                                                                                       |
+| **Min. Suseq. Investment:**  | PKR 100/-                                                                                                                                                                                                       |
+
+---
+
+CHUNK ID: 25
+
+MAIN HEADING:
+Alfalah GHP Islamic Income Fund
+
+SUB HEADING:
+FUND INFORMATION
+
+CONTENT:
+## FUND INFORMATION
+
+---
+
+CHUNK ID: 27
+
+MAIN HEADING:
+Alfalah GHP Islamic Income Fund
+
+SUB HEADING:
+FUND INFORMATION
+
+CONTENT:
+| **Min. Suseq. Investment:**  | PKR 100/-                                                                                                                                                                                                       |
+| **Auditor:**      
+
+[...truncated for CSV...]","[{""claim"": ""The risk profile of Alfalah GHP Islamic Income Fund is Medium."", ""verdict"": ""SUPPORTED"", ""supporting_chunk"": 1, ""explanation"": ""Chunk 1 lists the Risk Profile as Medium.""}]",
+8,What is the risk profile of Alfalah GHP Islamic Income Growth Fund?,,Medium,1,0.0,GROUNDED,1,100.0,1,1,0,0,NOT_ENOUGH_INFO,No reference answer provided for comparison.,"CHUNK ID: 1
+
+MAIN HEADING:
+
+
+SUB HEADING:
+
+
+CONTENT:
+|     | Fund Name                                      | Type                                             | Risk   |
+| --- | ---------------------------------------------- | ------------------------------------------------ | ------ |
+| 1   | Alfalah Islamic Amdani Fund                    | Shariah Compliant Money Market                   | Low    |
+| 2   | Alfalah Islamic Money Market Fund              | Shariah Compliant Money Market                   | Low    |
+| 3   | Alfalah GHP Islamic Income Fund                | Shariah Compliant Income Scheme                  | Medium |
+| 4   | Alfalah GHP Islamic Income Growth Fund         | Shariah Compliant Aggressive Fixed Income Scheme | Medium |
+| 5   | Alfalah GHP Islamic Stock Fund                 | Shariah Compliant Equity Scheme                  | High   |
+| 6   | Alfalah GHP Islamic Dedicated Equity Fund      | Shariah Compliant Dedicated Equity Scheme        | High   |
+| 7   | Alfalah GHP Islamic Value Fund                 | Shariah Compliant Asset Allocation Scheme        | High   |
+| 8   | Alfalah Islamic Asset Allocation Fund Plan 1   | Shariah Compliant Asset Allocation Scheme        | High   |
+| 9   | Alfalah Islamic Sovereign Plan-1               | Shariah Compliant Sovereign Income Scheme        | Medium |
+| 10  | Alfalah Islamic Sovereign Plan-2               | Shariah Compliant Sovereign Income scheme        | Medium |
+| 11  | Alfalah Islamic Sovereign Plan-3               | Shariah Compliant Sovereign Income scheme        | Medium |
+| 12  | Alfalah GHP Islamic Prosperity Planning Fund   | Shariah Compliant Islamic Fund of Fund Scheme    |        |
+| i   | Islamic Balanced Allocation Plan               | Shariah Compliant Islamic Fund of Fund Scheme    | Medium |
+| ii  | Islamic Moderate Allocation Plan               | Shariah Compliant Islamic Fund of Fund Scheme    | Medium |
+| iii | Islamic Active Allocation Plan – II            | Shariah Compliant Islamic Fund of Fund Scheme    | High   |
+| 13  | Alfalah GHP Islamic Prosperity Planning Fund 2 | Shariah Compliant Islamic Fund of Fund Scheme    |        |
+| i   | K Trade Islamic Plan -7                        | Shariah Compliant Islamic Fund of Fund Scheme    | Low    |
+| 14  | Alfalah GHP Islamic Pension Fund               | Shariah Compliant Voluntary Pension Fund Scheme  |        |
+| a)  | Equity Sub Fund                                |                                                  | High   |
+| b)  | Debt Sub Fund                                  |                                                  | Medium |
+| c)  | Money Market Sub Fund                          |                                                  | Low    |
+| 15  | Alfalah Islamic KPK Employee pension Fund      | Shariah Compliant Voluntary Pension Fund scheme  |        |
+| a)  | Money Market Sub Fund                          |                                                  | Low    |
+| 16  | Alfalah GOPB Islamic Pension Fund              | Wakalatul Istithmar based Fund                   |        |
+| a)  | Money Market Sub Fund                          |                                                  | Low    |
+| 17  | Alfalah Balochistan Islamic Pension Fund       | Wakalatul Istithmar based Fund                   |        |
+| a)  | Money Market Sub Fund                          |                                                  | Low    |","[{""claim"": ""Alfalah GHP Islamic Income Growth Fund has a Medium risk profile"", ""verdict"": ""SUPPORTED"", ""supporting_chunk"": 1, ""explanation"": ""Chunk 1 lists the fund with a risk rating of Medium.""}]",
+9,What is the risk profile of Alfalah GHP Islamic Stock Fund?,,High,5,0.0,GROUNDED,"1,0,0,0,0",20.0,1,1,0,0,NOT_ENOUGH_INFO,No reference answer was provided for comparison.,"CHUNK ID: 46
+
+MAIN HEADING:
+Alfalah GHP Islamic Stock Fund
+
+SUB HEADING:
+FUND INFORMATION
+
+CONTENT:
+## FUND INFORMATION
+
+| **Fund Stability Rating:**   | Not Yet Rated                                                       |
+| ---------------------------- | ------------------------------------------------------------------- |
+| **Category:**                | Shariah Compliant Equity Scheme                                     |
+| **Fund Type:**               | Open Ended                                                          |
+| **Benchmark:**               | KMI-30 Index                                                        |
+| **Launch date:**             | Sep 04, 2007                                                        |
+| **Par Value:**               | PKR 50/-                                                            |
+| **Pricing:**                 | Forward Day                                                         |
+| **SalesLoad:**               | 3.00%                                                               |
+| **Risk Profile:**            | High                                                                |
+| **Management Fee\*\*\*:**    | Upto 3.00% per annum of the average daily net assets of the Scheme. |
+| **Min. Initial Investment:** | PKR 500/-                                                           |
+| **Min. Suseq. Investment:**  | PKR 100/-                                                           |
+| **Auditor:**                 | Grant Thornton Pakistan                                             |
+| **Trustee:**                 | CDC Pakistan Limited                                                |
+| **Listing:**                 | Pakistan Stock Exchange                                             |
+| **Dealing Days:**            | Monday - Friday                                                     |
+| **Cut-Off Time:**            | 9:00 am - 4:00 pm                                                   |
+| **Leverage:**                | NIL                                                                 |
+
+---
+
+CHUNK ID: 45
+
+MAIN HEADING:
+Alfalah GHP Islamic Stock Fund
+
+SUB HEADING:
+
+
+CONTENT:
+# Alfalah GHP Islamic Stock Fund
+
+---
+
+CHUNK ID: 47
+
+MAIN HEADING:
+Alfalah GHP Islamic Stock Fund
+
+SUB HEADING:
+INVESTMENT OBJECTIVE
+
+CONTENT:
+## INVESTMENT OBJECTIVE
+Alfalah GHP Islamic Stock Fund (AGISF) is an Open Ended Shariah Compliant Islamic Equity Fund; The investment objective of the Fund is to achieve long term capital growth by investing primarily in shariah compliant equity securities.
+
+---
+
+CHUNK ID: 48
+
+MAIN HEADING:
+Alfalah GHP Islamic Stock Fund
+
+SUB HEADING:
+INVESTMENT COMMITTEE
+
+CONTENT:
+## INVESTMENT COMMITTEE
+
+Khaldoon Bin Latif Chief Executive Officer
+Ayub Khuhro Chief Investment Officer
+Faisal Ali Khan Chief Financial Officer
+Shariq Mukhtar Hashmi Chief Compliance Officer
+Imad Ansari Chief Risk Officer
+Muddasir Ahmed Shaikh Head of Equities
+Mustafa Kamal Head of Fixed Income
+Sana Abdullah, CFA Head of Research
+Salman Jawaid Fund manager Fixed Income Funds
+Anil Kumar, CFA Fund manager Equity Funds
+
+* Calculated on 12-month trailing data.
+
+**Since inception return is calculated on Compounded Annual Growth Rate (CAGR).
+
+*** Management fee of the fund has been amended from July 01, 2025 through 11th supplemental OD with consent of the SECP.
+
+## TOTAL EXPENSE RATIO BREAKUP
+
+| Total Expense Ratio Breakup | M.F   | Regulatory Fee | Trustee Fee | Levies & Taxes | Transaction Expenses | Third Party Expenses | Other Expenses | Total TER with Levies | Total TER without Levies |
+| --------------------------- | ----- | -------------- | ----------- | -------------- | -------------------- | -------------------- | -------------- | --------------------- | ------------------------ |
+| MTD                         | 3.00% | 0.10%          | 0.11%       | 0.54%          | 0.62%                | 0.02%                | 0.18%          | 4.57%                 | 4.03%                    |
+| YTD           
+
+[...truncated for CSV...]","[{""claim"": ""The risk profile of Alfalah GHP Islamic Stock Fund is High"", ""verdict"": ""SUPPORTED"", ""supporting_chunk"": 1, ""explanation"": ""Chunk 1 explicitly lists the Risk Profile as High.""}]",
+10,What is the risk profile of Alfalah GHP Islamic Dedicated Equity Fund?,,Risk profile: High.,5,0.0,GROUNDED,"1,0,0,0,0",20.0,1,1,0,0,NOT_ENOUGH_INFO,No reference answer was provided for comparison.,"CHUNK ID: 53
+
+MAIN HEADING:
+Alfalah GHP Islamic Dedicated Equity Fund
+
+SUB HEADING:
+FUND INFORMATION
+
+CONTENT:
+## FUND INFORMATION
+
+|                              |                                                                     |
+| ---------------------------- | ------------------------------------------------------------------- |
+| **Fund Stability Rating:**   | Not Yet Rated                                                       |
+| **Category:**                | Shariah Compliant Dedicated Equity Scheme                           |
+| **Fund Type:**               | Open Ended                                                          |
+| **Benchmark:**               | KMI-30 Index                                                        |
+| **Launch date:**             | May 25, 2017                                                        |
+| **Par Value:**               | PKR 100/-                                                           |
+| **Pricing:**                 | Forward Day                                                         |
+| **SalesLoad:**               | 3.00%                                                               |
+| **Risk Profile:**            | High                                                                |
+| **Management Fee\*\*\*:**    | Upto 3.00% per annum of the average daily net assets of the Scheme. |
+| **Min. Initial Investment:** | PKR 10,000/-                                                        |
+| **Min. Suseq. Investment:**  | PKR 1,000/-                                                         |
+| **Auditor:**                 | Yousuf Adil Chartered Accountants                                   |
+| **Trustee:**                 | CDC Pakistan Limited                                                |
+| **Listing:**                 | Pakistan Stock Exchange                                             |
+| **Dealing Days:**            | Monday - Friday                                                     |
+| **Cut-Off Time:**            | 9:00 am - 4:00 pm                                                   |
+| **Leverage:**                | NIL                                                                 |
+
+
+Upto 3.00% per annum of the average daily net assets of the Scheme.
+
+Jun Jul
+
+* Calculated on 12-month trailing data.
+
+**Since inception return is calculated on Compounded Annual Growth Rate (CAGR).
+
+*** Management fee of the fund has been amended from July 01, 2025 through 9th supplemental OD with consent of the SECP.
+
+## TOTAL EXPENSE RATIO BREAKUP
+
+| Total Expense Ratio Breakup | M.F   | Regulatory Fee | Trustee Fee | Levies & Taxes | Transaction Expenses | Third Party Expenses | Other Expenses | Total TER with Levies | Total TER without Levies |
+| --------------------------- | ----- | -------------- | ----------- | -------------- | -------------------- | -------------------- | -------------- | --------------------- | ------------------------ |
+| MTD                         | 3.00% | 0.10%          | 0.20%       | 0.52%          | 0.66%                | 0.97%                | 0.00%          | 5.44%                 | 4.92%                    |
+| YTD                         | 3.00% | 0.10%          | 0.20%       | 0.52%          | 0.66%                | 0.97%                | 0.00%          | 5.44%                 | 4.92%                    |
+
+
+3-Year
+
+---
+
+CHUNK ID: 54
+
+MAIN HEADING:
+Alfalah GHP Islamic Dedicated Equity Fund
+
+SUB HEADING:
+FUND INFORMATION
+
+CONTENT:
+3-Year
+
+|                                                         | BM          | AGIDEF      |
+| ------------------------------------------------------- | ----------- | ----------- |
+| **Since Inception Return\*\***                          | **11.74%**  | **9.92%**   |
+| FYTD                                                    | -3.94%      | -4.90%      |
+| **July-26**                                             | **-3.94%**  | **-4.90%**  |
+| *Avg. Peer Group Return for Jul, 2026 was -4.39%*       |           
+
+[...truncated for CSV...]","[{""claim"": ""Risk profile is High"", ""verdict"": ""SUPPORTED"", ""supporting_chunk"": 1, ""explanation"": ""Chunk 1 lists the Risk Profile as High for the fund.""}]",
+11,What is the risk profile of Alfalah GHP Islamic Value Fund?,,High,5,0.0,GROUNDED,"1,0,0,0,0",20.0,1,1,0,0,NOT_ENOUGH_INFO,No reference answer was provided for comparison.,"CHUNK ID: 59
+
+MAIN HEADING:
+Alfalah GHP Islamic Value Fund
+
+SUB HEADING:
+FUND INFORMATION
+
+CONTENT:
+## FUND INFORMATION
+
+**Fund Stability Rating:** **Category:** **Fund Type:**
+
+Not Yet Rated
+Shariah Comp. Asset Alloc. Scheme
+Open Ended
+
+**Benchmark:** Daily weighted return of KMI-30 Index for equity portion & 75% six (6) months PKISRV rates + 25% six (6) months average of the highest rates on savings account of three (3) AA rated scheduled Islamic Banks or Islamic Windows of Conventional Banks as selected by MUFAP for fixed income portion & 90% three (3) months PKISRV rates + 10% three (3) months average of the highest rates on savings account of three (3) AA rated scheduled Islamic Banks or Islamic Windows of Conventional Banks as selected by MUFAP for Money Market portion, based on Fund's actual allocation.
+
+**Benchmark:**
+
+|                              |                                                                                                       |
+| ---------------------------- | ----------------------------------------------------------------------------------------------------- |
+| **Launch date:**             | Oct 12, 2017                                                                                          |
+| **Par Value:**               | PKR 100/-                                                                                             |
+| **Pricing:**                 | Forward Day                                                                                           |
+| **SalesLoad:**               | up to 2.00%                                                                                           |
+| **Risk Profile:**            | High                                                                                                  |
+| **Management Fee\*\*\*:**    | Upto 3% p.a. equity portion, upto 1.5% p.a for fixed income fund, up to 1.25% of money market portion |
+| **Min. Initial Investment:** | PKR 500/-                                                                                             |
+| **Min. Suseq. Investment:**  | PKR 100/-                                                                                             |
+| **Auditor:**                 | Grant Thornton Pakistan                                                                               |
+| **Trustee:**                 | CDC Pakistan Limited                                                                                  |
+| **Listing:**                 | Pakistan Stock Exchange                                                                               |
+| **Dealing Days:**            | Monday - Friday                                                                                       |
+| **Cut-Off Time:**            | 9:00 am - 4:00 pm                                                                                     |
+| **Leverage:**                | NIL                                                                                                   |
+
+
+Upto 3% p.a. equity portion, upto 1.5% p.a for fixed income fund, up to 1.25% of money market portion
+
+* Calculated on 12-month trailing data.
+
+**Since inception return is calculated on Compounded Annual Growth Rate (CAGR).
+
+*** Management fee of the fund has been amended from July 01, 2025 through 08th supplemental OD with consent of the SECP.
+
+## TOTAL EXPENSE RATIO BREAKUP
+
+---
+
+CHUNK ID: 60
+
+MAIN HEADING:
+Alfalah GHP Islamic Value Fund
+
+SUB HEADING:
+FUND INFORMATION
+
+CONTENT:
+Upto 3% p.a. equity portion, upto 1.5% p.a for fixed income fund, up to 1.25% of money market portion
+
+* Calculated on 12-month trailing data.
+
+**Since inception return is calculated on Compounded Annual Growth Rate (CAGR).
+
+*** Management fee of the fund has been amended from July 01, 2025 through 08th supplemental OD with consent of the SECP.
+
+## TOTAL EXPENSE RATIO BREAKUP
+
+| Total Expense Ratio Breakup | M.F   | Regulatory Fee | Trustee Fee | Levies & Taxes | Transaction Ex
+
+[...truncated for CSV...]","[{""claim"": ""The risk profile of Alfalah GHP Islamic Value Fund is High."", ""verdict"": ""SUPPORTED"", ""supporting_chunk"": 1, ""explanation"": ""Chunk 1 lists the fund's risk profile as High.""}]",
+12,What is the risk profile of Alfalah Islamic Asset Allocation Fund Plan 1?,,High,1,0.0,GROUNDED,1,100.0,1,1,0,0,NOT_ENOUGH_INFO,No reference answer provided for comparison.,"CHUNK ID: 1
+
+MAIN HEADING:
+
+
+SUB HEADING:
+
+
+CONTENT:
+|     | Fund Name                                      | Type                                             | Risk   |
+| --- | ---------------------------------------------- | ------------------------------------------------ | ------ |
+| 1   | Alfalah Islamic Amdani Fund                    | Shariah Compliant Money Market                   | Low    |
+| 2   | Alfalah Islamic Money Market Fund              | Shariah Compliant Money Market                   | Low    |
+| 3   | Alfalah GHP Islamic Income Fund                | Shariah Compliant Income Scheme                  | Medium |
+| 4   | Alfalah GHP Islamic Income Growth Fund         | Shariah Compliant Aggressive Fixed Income Scheme | Medium |
+| 5   | Alfalah GHP Islamic Stock Fund                 | Shariah Compliant Equity Scheme                  | High   |
+| 6   | Alfalah GHP Islamic Dedicated Equity Fund      | Shariah Compliant Dedicated Equity Scheme        | High   |
+| 7   | Alfalah GHP Islamic Value Fund                 | Shariah Compliant Asset Allocation Scheme        | High   |
+| 8   | Alfalah Islamic Asset Allocation Fund Plan 1   | Shariah Compliant Asset Allocation Scheme        | High   |
+| 9   | Alfalah Islamic Sovereign Plan-1               | Shariah Compliant Sovereign Income Scheme        | Medium |
+| 10  | Alfalah Islamic Sovereign Plan-2               | Shariah Compliant Sovereign Income scheme        | Medium |
+| 11  | Alfalah Islamic Sovereign Plan-3               | Shariah Compliant Sovereign Income scheme        | Medium |
+| 12  | Alfalah GHP Islamic Prosperity Planning Fund   | Shariah Compliant Islamic Fund of Fund Scheme    |        |
+| i   | Islamic Balanced Allocation Plan               | Shariah Compliant Islamic Fund of Fund Scheme    | Medium |
+| ii  | Islamic Moderate Allocation Plan               | Shariah Compliant Islamic Fund of Fund Scheme    | Medium |
+| iii | Islamic Active Allocation Plan – II            | Shariah Compliant Islamic Fund of Fund Scheme    | High   |
+| 13  | Alfalah GHP Islamic Prosperity Planning Fund 2 | Shariah Compliant Islamic Fund of Fund Scheme    |        |
+| i   | K Trade Islamic Plan -7                        | Shariah Compliant Islamic Fund of Fund Scheme    | Low    |
+| 14  | Alfalah GHP Islamic Pension Fund               | Shariah Compliant Voluntary Pension Fund Scheme  |        |
+| a)  | Equity Sub Fund                                |                                                  | High   |
+| b)  | Debt Sub Fund                                  |                                                  | Medium |
+| c)  | Money Market Sub Fund                          |                                                  | Low    |
+| 15  | Alfalah Islamic KPK Employee pension Fund      | Shariah Compliant Voluntary Pension Fund scheme  |        |
+| a)  | Money Market Sub Fund                          |                                                  | Low    |
+| 16  | Alfalah GOPB Islamic Pension Fund              | Wakalatul Istithmar based Fund                   |        |
+| a)  | Money Market Sub Fund                          |                                                  | Low    |
+| 17  | Alfalah Balochistan Islamic Pension Fund       | Wakalatul Istithmar based Fund                   |        |
+| a)  | Money Market Sub Fund                          |                                                  | Low    |","[{""claim"": ""The risk profile of Alfalah Islamic Asset Allocation Fund Plan 1 is High."", ""verdict"": ""SUPPORTED"", ""supporting_chunk"": 1, ""explanation"": ""Chunk 1 lists Alfalah Islamic Asset Allocation Fund Plan 1 with a risk rating of High.""}]",
